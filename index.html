@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduSpark — Learn Smarter, Grow Faster</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+</head>
+<body>
+ 
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">
+      <div class="logo-icon"><i class="ti ti-bolt"></i></div>
+      EduSpark
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button class="nav-cta" onclick="scrollToSection('contact')">Get started</button>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <i class="ti ti-menu-2"></i>
+    </button>
+  </nav>
+ 
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#courses" onclick="closeMobile()">Courses</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+ 
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">
+      <i class="ti ti-sparkles"></i>
+      AI-powered learning platform
+    </div>
+    <h1>Learn smarter,<br>grow <span class="accent">faster</span></h1>
+    <p>EduSpark uses artificial intelligence to personalise your learning path — adapting to your pace, goals, and style so every minute counts.</p>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="scrollToSection('courses')">Explore courses &rarr;</button>
+      <button class="btn-outline" onclick="scrollToSection('about')">Learn more</button>
+    </div>
+  </section>
+ 
+  <!-- STATS -->
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-num">120K+</div>
+      <div class="stat-label">Active learners</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">850+</div>
+      <div class="stat-label">Expert-led courses</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">94%</div>
+      <div class="stat-label">Completion rate</div>
+    </div>
+  </div>
+ 
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-tag">About us</div>
+    <h2 class="section-title">Built for curious minds</h2>
+    <p class="section-sub">We believe great education should be accessible, adaptive, and engaging — for everyone, everywhere.</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Founded in 2022, EduSpark is an EdTech company on a mission to democratise quality education through AI personalisation. We work with top educators, industry experts, and learners to build a platform that truly adapts to you.</p>
+        <p>Our engine analyses your progress in real time, recommends the right content, and keeps you motivated with smart nudges — so you are always moving forward.</p>
+        <div class="value-item">
+          <div class="value-icon"><i class="ti ti-brain"></i></div>
+          <div class="value-text">
+            <strong>Adaptive AI engine</strong>
+            <span>Content that adjusts to your skill level automatically</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><i class="ti ti-globe"></i></div>
+          <div class="value-text">
+            <strong>Learn anywhere</strong>
+            <span>Mobile-first, works offline, available in 15 languages</span>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon"><i class="ti ti-certificate"></i></div>
+          <div class="value-text">
+            <strong>Industry-recognised certs</strong>
+            <span>Credentials accepted by 500+ partner companies</span>
+          </div>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="section-tag" style="margin-bottom:1rem;">Our team</div>
+        <div class="member">
+          <div class="avatar" style="background:#E6F1FB;color:#0C447C;">PA</div>
+          <div class="member-info"><strong>Priya Anand</strong><span>CEO & Co-founder</span></div>
+        </div>
+        <div class="member">
+          <div class="avatar" style="background:#E1F5EE;color:#085041;">RK</div>
+          <div class="member-info"><strong>Rohan Kapoor</strong><span>CTO & Co-founder</span></div>
+        </div>
+        <div class="member">
+          <div class="avatar" style="background:#FAECE7;color:#711113;">NS</div>
+          <div class="member-info"><strong>Neha Sharma</strong><span>Head of Curriculum</span></div>
+        </div>
+        <div class="member">
+          <div class="avatar" style="background:#EEEDFE;color:#26215C;">AM</div>
+          <div class="member-info"><strong>Arjun Mehta</strong><span>Head of AI & Data</span></div>
+        </div>
+        <p class="team-note">A 40-person team across Delhi, Bangalore, and London.</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="section-tag">Services</div>
+    <h2 class="section-title">Everything you need to grow</h2>
+    <p class="section-sub">Whether you are an individual learner, a team, or a university — EduSpark has the tools for you.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon" style="background:#E6F1FB;"><i class="ti ti-user-circle" style="color:#185FA5;"></i></div>
+        <h3>Personal learning</h3>
+        <p>AI-curated paths built around your goals, schedule, and current skill level.</p>
+        <div class="service-tag" style="background:#E6F1FB;color:#0C447C;">Individual</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:#E1F5EE;"><i class="ti ti-users" style="color:#0F6E56;"></i></div>
+        <h3>Team upskilling</h3>
+        <p>Bulk enrolment, manager dashboards, and progress tracking for entire teams.</p>
+        <div class="service-tag" style="background:#E1F5EE;color:#085041;">Business</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:#EEEDFE;"><i class="ti ti-school" style="color:#534AB7;"></i></div>
+        <h3>Campus edition</h3>
+        <p>LMS integration, institution-branded portals, and faculty analytics for universities.</p>
+        <div class="service-tag" style="background:#EEEDFE;color:#26215C;">Academic</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon" style="background:#FAEEDA;"><i class="ti ti-robot" style="color:#854F0B;"></i></div>
+        <h3>AI tutor</h3>
+        <p>24/7 conversational AI tutor that answers questions, gives feedback, and reviews assignments.</p>
+        <div class="service-tag" style="background:#FAEEDA;color:#412402;">AI-powered</div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- COURSES -->
+  <section class="section" id="courses">
+    <div class="section-tag">Courses</div>
+    <h2 class="section-title">Popular right now</h2>
+    <p class="section-sub">Handpicked courses trending among our community of 120,000+ learners.</p>
+    <div class="courses-list">
+      <div class="course-row">
+        <div class="course-left">
+          <div class="course-dot" style="background:#4A7FE5;"></div>
+          <div>
+            <div class="course-name">Machine learning fundamentals</div>
+            <div class="course-meta">12 weeks &middot; Beginner &middot; Dr. Alok Gupta</div>
+          </div>
+        </div>
+        <div class="course-badge" style="background:#E6F1FB;color:#0C447C;">Bestseller</div>
+      </div>
+      <div class="course-row">
+        <div class="course-left">
+          <div class="course-dot" style="background:#1D9E75;"></div>
+          <div>
+            <div class="course-name">Full-stack web development</div>
+            <div class="course-meta">16 weeks &middot; Intermediate &middot; Meena Iyer</div>
+          </div>
+        </div>
+        <div class="course-badge" style="background:#E1F5EE;color:#085041;">New</div>
+      </div>
+      <div class="course-row">
+        <div class="course-left">
+          <div class="course-dot" style="background:#D4537E;"></div>
+          <div>
+            <div class="course-name">UX design & research</div>
+            <div class="course-meta">8 weeks &middot; Beginner &middot; Riya Saxena</div>
+          </div>
+        </div>
+        <div class="course-badge" style="background:#FBEAF0;color:#72243E;">Trending</div>
+      </div>
+      <div class="course-row">
+        <div class="course-left">
+          <div class="course-dot" style="background:#BA7517;"></div>
+          <div>
+            <div class="course-name">Data analytics with Python</div>
+            <div class="course-meta">10 weeks &middot; Intermediate &middot; Suresh Pillai</div>
+          </div>
+        </div>
+        <div class="course-badge" style="background:#FAEEDA;color:#412402;">Popular</div>
+      </div>
+      <div class="course-row">
+        <div class="course-left">
+          <div class="course-dot" style="background:#7F77DD;"></div>
+          <div>
+            <div class="course-name">Product management essentials</div>
+            <div class="course-meta">6 weeks &middot; All levels &middot; Karan Bhatia</div>
+          </div>
+        </div>
+        <div class="course-badge" style="background:#EEEDFE;color:#26215C;">Top rated</div>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="section-tag">Contact</div>
+    <h2 class="section-title">Get in touch</h2>
+    <p class="section-sub">Have questions? We would love to hear from you — whether you are a student, an institution, or a corporate team.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-mail"></i></div>
+          <div><strong>Email us</strong><span>hello@eduspark.ai</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-phone"></i></div>
+          <div><strong>Call us</strong><span>+91 98765 43210</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-map-pin"></i></div>
+          <div><strong>Headquarters</strong><span>Connaught Place, New Delhi, India</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="ti ti-clock"></i></div>
+          <div><strong>Support hours</strong><span>Mon – Fri, 9am – 7pm IST</span></div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="fname" placeholder="Your name" required />
+        <input type="email" id="femail" placeholder="Your email" required />
+        <input type="text" id="fsubject" placeholder="Subject (e.g. Course inquiry, Partnership)" />
+        <textarea id="fmessage" placeholder="Your message..." required></textarea>
+        <button type="submit" class="btn-primary" style="width:100%;">Send message &rarr;</button>
+        <div id="formSuccess" class="form-success" style="display:none;">
+          <i class="ti ti-circle-check"></i> Message sent! We will get back to you within 24 hours.
+        </div>
+      </form>
+    </div>
+  </section>
+ 
+  <!-- FOOTER -->
+  <footer>
+    <div class="logo">
+      <div class="logo-icon"><i class="ti ti-bolt"></i></div>
+      EduSpark
+    </div>
+    <p>&copy; 2025 EduSpark Technologies Pvt. Ltd.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Careers</a>
+    </div>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
